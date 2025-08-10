@@ -1,6 +1,7 @@
-const CACHE = 'pwa-min-v1';
+// مناسب لجذر الموقع بدون مجلدات
+const CACHE = 'pwa-min-v2';
 const ASSETS = [
-  '/',
+  '/', // الصفحة الرئيسية
   'index.html',
   'manifest.json',
   'icon-192.png',

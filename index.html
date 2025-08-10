@@ -350,14 +350,10 @@
   </div>
   
   
-  <!-- رابط ملف الـ manifest -->
 <link rel="manifest" href="manifest.json">
-
-<!-- تسجيل الـ Service Worker -->
 <script>
   if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('sw.js')
-      .catch(console.error);
+    navigator.serviceWorker.register('sw.js').catch(console.error);
   }
 </script>
   
